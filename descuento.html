@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Descuentos IST Autoelevadores</title>
+<meta name="claude:search" content="Página de descuentos de IST Autoelevadores. La persona toca un botón para ir al Instagram del local y seguir la cuenta; al volver se desbloquea el enlace del descuento. Diseño industrial en amarillo y gris, pensada para abrirse desde un código QR en el celular.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{
+  --bg:#E9ECEE; --card:#FFFFFF; --ink:#23282D; --mute:#5E6872; --line:#C9CFD4;
+  --yellow:#FFC400; --on-yellow:#23282D; --locked:#D5DADE; --locked-ink:#6B747C;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#1B1F23; --card:#262B30; --ink:#F1F3F4; --mute:#A3ACB4; --line:#3A4148;
+    --locked:#30363C; --locked-ink:#8A949C; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1B1F23; --card:#262B30; --ink:#F1F3F4; --mute:#A3ACB4; --line:#3A4148;
+  --locked:#30363C; --locked-ink:#8A949C; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Barlow",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:17px;line-height:1.45;min-height:100vh;display:flex;justify-content:center}
+main{width:100%;max-width:440px;padding:20px 18px 36px}
+.stripe{height:14px;margin:0 -18px 22px;background:repeating-linear-gradient(-45deg,var(--yellow) 0 14px,var(--ink) 14px 28px)}
+h1{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:700;font-size:44px;line-height:1;margin:0 0 10px;letter-spacing:.01em}
+.lead{color:var(--mute);margin:0 0 24px;max-width:34ch}
+.step{background:var(--card);border:2px solid var(--ink);padding:18px;margin-bottom:14px}
+.step h2{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-size:24px;margin:0 0 6px;line-height:1.1}
+.step p{margin:0 0 14px;color:var(--mute);font-size:16px}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;font:inherit;font-weight:500;font-size:18px;padding:15px 16px;border:2px solid var(--ink);background:var(--yellow);color:var(--on-yellow);cursor:pointer}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn:active{transform:translateY(1px)}
+.step.locked{border-color:var(--line);background:var(--locked)}
+.step.locked h2,.step.locked p{color:var(--locked-ink)}
+.step.locked .btn{background:transparent;color:var(--locked-ink);border-color:var(--locked-ink);border-style:dashed;pointer-events:none}
+.done .btn{background:transparent;color:var(--mute);border-color:var(--line)}
+.state{font-size:15px;color:var(--mute);margin:12px 0 0;min-height:1.4em}
+.unlocked-note{font-weight:500;color:var(--ink)}
+.prices{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.prices li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.prices .n{font-weight:500;color:var(--ink);font-size:16px}
+.prices .p{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:700;font-size:22px;white-space:nowrap;color:var(--ink)}
+.step p.fine{margin:14px 0 0;font-size:14px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:no-preference){.step{transition:background .25s,border-color .25s}}
+</style>
+</head>
+<body>
+<main>
+  <div class="stripe" aria-hidden="true"></div>
+  <h1>Tu descuento está a un paso</h1>
+  <p class="lead">Seguinos en Instagram y desbloqueá el enlace con los descuentos.</p>
+
+  <section class="step" id="s1">
+    <h2>Seguí nuestra cuenta</h2>
+    <p>Se abre Instagram. Tocá “Seguir” y volvé a esta página.</p>
+    <a class="btn" id="igBtn" href="#" target="_blank" rel="noopener">Ir a Instagram</a>
+    <p class="state" id="state" aria-live="polite"></p>
+  </section>
+
+  <section class="step locked" id="s2">
+    <h2>Precios especiales de apertura</h2>
+    <p id="s2text">Se desbloquea cuando vuelvas de Instagram.</p>
+    <div class="btn" id="lockBox" aria-disabled="true">Bloqueado</div>
+    <ul class="prices" id="prices" hidden>
+      <li><span class="n">CPCD25 K2 Q22, 3700 mm</span><span class="p">USD 11.900</span></li>
+      <li><span class="n">CPCD25 K2 Q22, 4700 mm</span><span class="p">USD 12.300</span></li>
+      <li><span class="n">CPD25 H2 litio, 4700 mm</span><span class="p">USD 16.300</span></li>
+      <li><span class="n">CDD15 J apilador, 3000 mm</span><span class="p">USD 2.600</span></li>
+      <li><span class="n">CBD20J li3 zorra litio</span><span class="p">USD 1.450</span></li>
+      <li><span class="n">CPCD25 new H Mitsubishi, 4700 mm</span><span class="p">USD 16.000</span></li>
+    </ul>
+    <p class="fine" id="fine" hidden>Todos los precios son más IVA. Para consultar, escribinos por mensaje directo en Instagram.</p>
+  </section>
+</main>
+
+<script>
+// ====== EDITAR ACÁ ======
+var IG_URL = "https://www.instagram.com/ist_autoelevadores?jplx=MTV0azUyMmNmMnczcA==";
+// ========================
+
+var KEY = "ist_discount_unlocked";
+var igBtn = document.getElementById("igBtn");
+var lockBox = document.getElementById("lockBox");
+var prices = document.getElementById("prices");
+var s1 = document.getElementById("s1");
+var s2 = document.getElementById("s2");
+var state = document.getElementById("state");
+var s2text = document.getElementById("s2text");
+var leftAt = 0, clicked = false, timer = null;
+
+igBtn.href = IG_URL;
+
+function unlock(){
+  s2.classList.remove("locked");
+  s1.classList.add("done");
+  lockBox.hidden = true;
+  prices.hidden = false;
+  document.getElementById("fine").hidden = false;
+  s2text.textContent = "Desbloqueado. Valores en dólares.";
+  s2text.className = "unlocked-note";
+  state.textContent = "";
+  igBtn.textContent = "Volver a Instagram";
+  try { localStorage.setItem(KEY, "1"); } catch (e) {}
+}
+
+igBtn.addEventListener("click", function(){
+  if (s2.classList.contains("locked")) {
+    clicked = true;
+    leftAt = Date.now();
+    state.textContent = "Cuando vuelvas se desbloquea el descuento.";
+    // respaldo: si el navegador no avisa que volviste, se desbloquea a los 12 segundos
+    clearTimeout(timer);
+    timer = setTimeout(unlock, 12000);
+  }
+});
+
+document.addEventListener("visibilitychange", function(){
+  if (document.visibilityState === "visible" && clicked && Date.now() - leftAt > 2500) {
+    clearTimeout(timer);
+    unlock();
+  }
+});
+
+try { if (localStorage.getItem(KEY) === "1") unlock(); } catch (e) {}
+</script>
+</body>
+</html>
